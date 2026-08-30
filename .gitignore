@@ -1,0 +1,6 @@
+# Ignore everything except the profile README
+*
+
+# Allow the profile README and this gitignore
+!README.md
+!.gitignore
