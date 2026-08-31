@@ -255,8 +255,6 @@ I'm open to collaborating on:
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=mahdy47&color=2DCC70&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
-
 <br/>
 
 Made with 💚 by Abdelrahman Mahmoud
