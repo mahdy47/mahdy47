@@ -25,15 +25,17 @@
 
 ## 🎯 Current Focus
 
+I'm actively building security tooling and studying offensive security:
+
+- 🔍 **scopeout** — an engagement-state engine for pentesting (Python + SQLite) with a live read-only web dashboard ([demo](https://scopeout-virid.vercel.app))
+- 🛡️ **CyberStudyHub** — a full-stack web app for security students (React/Express/Prisma) with real 2FA, encrypted notes, and a CI-tested API + E2E suite
+- 🔬 Studying **Network & Application Penetration Testing**, **Web Application Security**, and hands-on CTF/lab work
+
+<!-- markdownlint-disable -->
+```text
+Network Enumeration → Vulnerability Assessment → Network Pentesting → Web App Security → CTFs & Labs
 ```
-🔒 Network Penetration Testing
-🔓 Application Penetration Testing
-🌐 Web Application Security
-🛡️  Vulnerability Assessment
-🐧 Linux & Networking
-🏴 CTFs / Security Labs
-⚙️  Security Automation
-```
+<!-- markdownlint-enable -->
 
 ---
 
@@ -95,38 +97,43 @@
 
 <table>
 <tr>
+<td valign="top">
+
+### 🎯 [scopeout](https://github.com/mahdy47/scopeout) — [live demo](https://scopeout-virid.vercel.app)
+An **engagement-state engine for penetration testing** (Python + SQLite). Imports your Nmap recon and keeps a live model of **Asset → Service → Lead → Result → Coverage**, telling you what to test next — so you never repeat work or lose where you left off. Ships a report builder, credential-reuse suggestions, and a read-only web dashboard.
+
+**Highlights:**
+- Nmap `-oX` import → prioritized next-steps planner
+- Coverage tracking + per-service methodology seeds
+- Markdown engagement report builder
+- Read-only FastAPI web dashboard (Vercel-deployed), credential-redacted
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Penetration%20Testing-2D4059?style=flat-square"/>
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-### 🔒 [CyberStudyHub](https://github.com/mahdy47/cyberstudyhub)
-A cybersecurity-focused full-stack web application designed for security learners and professionals.
+### 🔍 [Port Scanner](https://github.com/mahdy47/Port-Scanner-)
+A single-file Python port scanner for **authorized** security testing — TCP/UDP scanning, banner grabbing, service fingerprinting, and export to txt/json/csv/html (with CSV formula-injection protection).
 
-**Features:**
-- Task management for security studies
-- Pomodoro timer for focused sessions
-- Encrypted notes for sensitive information
-- CTF tracking and progress logging
-- Vulnerability documentation system
-- JWT authentication for secure access
-
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Network%20Security-4EAA25?style=flat-square"/>
 
 </td>
 <td width="50%" valign="top">
 
-### 🔍 [Port Scanner](https://github.com/mahdy47/Port-Scanner-)
-A port scanning tool built to strengthen practical understanding of network reconnaissance and port enumeration.
+### 🛡️ [CyberStudyHub](https://github.com/mahdy47/cyberstudyhub)
+A full-stack web app for security students (React + Express + Prisma) — task management, Pomodoro timer, **AES-256 encrypted notes**, CTF tracker, vulnerability docs, with real **JWT auth, 2FA (TOTP), and a CI-tested API + Playwright E2E suite**.
 
-**Features:**
-- Network reconnaissance and host discovery
-- Port enumeration across target systems
-- Security assessment workflow support
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Networking-4EAA25?style=flat-square"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
 
 </td>
 </tr>
@@ -134,13 +141,7 @@ A port scanning tool built to strengthen practical understanding of network reco
 <td colspan="2" valign="top">
 
 ### ⚽ [Football Booking Website](https://github.com/mahdy47/Football-booking-website)
-A responsive client-side football match booking application.
-
-**Features:**
-- Match creation and management
-- Join matches as the opposing team
-- localStorage-based data persistence
-- Responsive design across devices
+A responsive client-side football match booking app (create a match, join as the opposing team, `localStorage` persistence, safe DOM rendering).
 
 <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
@@ -170,7 +171,7 @@ A responsive client-side football match booking application.
 <tr>
 <td>
 
-🌐 **Published 3 Open Source Projects** — Demonstrating practical experience across web development, cybersecurity, and security tooling
+🚀 **Built scopeout** — An engagement-state engine for penetration testing, with a Vercel-deployed read-only web dashboard
 
 </td>
 <td>
