@@ -4,7 +4,7 @@
 
 ### Cybersecurity Student | Penetration Tester | Network & Application Security
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2DCC70&center=true&vCenter=true&width=600&lines=Network+Penetration+Testing;Application+Penetration+Testing;Web+Application+Security;Vulnerability+Assessment;CTF+%26+Security+Labs" alt="Typing SVG" />
+<img src="https://readme-typing-svg.vercel.app?font=Fira+Code&pause=1000&color=2DCC70&center=true&vCenter=true&width=600&lines=Network+Penetration+Testing;Application+Penetration+Testing;Web+Application+Security;Vulnerability+Assessment;CTF+%26+Security+Labs" alt="Typing SVG" />
 
 <br/>
 
@@ -209,7 +209,7 @@ Expected Graduation: **2027**
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=mahdy47&show_icons=true&theme=radical&bg_color=0d1117&hide_border=true&title_color=2DCC70&icon_color=2DCC70&text_color=c9d1d9" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mahdy47&theme=radical&background=0d1117&hide_border=true&ring=2DCC70&fire=2DCC70&currStreakLabel=2DCC70" width="48%"/>
+<img src="https://github-readme-streak-stats.demolab.dev/?user=mahdy47&theme=radical&background=0d1117&hide_border=true&ring=2DCC70&fire=2DCC70&currStreakLabel=2DCC70" width="48%"/>
 
 <br/>
 
