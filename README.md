@@ -254,10 +254,4 @@ I'm open to collaborating on:
 
 > *"Breaking systems to understand how to secure them."*
 
-<br/>
-
-<br/>
-
-Made with 💚 by Abdelrahman Mahmoud
-
 </div>
