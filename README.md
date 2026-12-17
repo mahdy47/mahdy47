@@ -68,7 +68,7 @@
 <p align="center">
   <a href="https://abdelrahman-elmahdydev.vercel.app/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/abdelrahman-el-mahdy-2367aa330/">LinkedIn</a> ·
-  <a href="https://medium.com/@abdelrahman.mahmoud0470">Medium</a>
+  <a href="https://medium.com/@abdelrahman.mahmoud0470"><img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&amp;logo=medium&amp;logoColor=white" alt="Medium" valign="middle"></a>
 </p>
 
 <p align="center">
