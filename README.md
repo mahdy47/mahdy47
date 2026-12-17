@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.gif" alt="Mahdi — Cybersecurity student focused on web and network security" width="1000">
+  <img src="assets/profile-motion.svg" alt="Mahdi — Web, Mobile Application and Network Security" width="1000">
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
   <a href="https://medium.com/@abdelrahman.mahmoud0470">Medium</a>
 </p>
 
-I'm a Computer Science student at El Shorouk Academy. I build web applications and Python tools for security workflows, and practice through CTFs and hands-on labs.
+I'm a Computer Science student at El Shorouk Academy with a focus on web security, mobile application security, and network security. I build web applications and Python tools for security workflows, and practice through CTFs and hands-on labs.
 
 ## Featured project
 

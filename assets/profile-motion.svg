@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" role="img" aria-labelledby="title">
+  <title id="title">Mahdi — Web, Mobile Application and Network Security</title>
+  <style>
+    .sweep { animation: sweep 6s linear infinite; }
+    .orbit { transform-origin: 815px 140px; animation: orbit 12s linear infinite; }
+    @keyframes sweep { from { transform: translateX(-210px); } to { transform: translateX(1050px); } }
+    @keyframes orbit { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      .sweep { display: none; }
+      .orbit { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101827"/><stop offset="1" stop-color="#102f37"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#73e5d7" stroke-opacity=".14"/>
+    </pattern>
+    <linearGradient id="light">
+      <stop stop-color="#77ffee" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#77ffee" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#77ffee" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1000" height="280" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="280" fill="url(#background)"/>
+    <rect width="1000" height="280" fill="url(#grid)"/>
+    <rect class="sweep" width="210" height="280" fill="url(#light)"/>
+    <circle cx="815" cy="140" r="92" fill="none" stroke="#72e5d5" stroke-opacity=".25"/>
+    <circle cx="815" cy="140" r="72" fill="none" stroke="#72e5d5" stroke-opacity=".3" stroke-dasharray="3 8"/>
+    <g class="orbit" fill="#8ff5e5">
+      <circle cx="815" cy="48" r="5"/><circle cx="815" cy="232" r="3" opacity=".55"/>
+    </g>
+    <path d="M815 99l34 13v24c0 23-15 39-34 47-19-8-34-24-34-47v-24z M801 141l10 10 20-22" fill="none" stroke="#8ff5e5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-family="Arial, sans-serif">
+      <text x="62" y="91" fill="#8ff5e5" font-size="19" letter-spacing="3">CYBERSECURITY</text>
+      <text x="59" y="165" fill="#f3f8fd" font-size="78" font-weight="700">Mahdi</text>
+      <text x="62" y="217" fill="#c4dce5" font-size="24">Web · Mobile Application Security · Network Security</text>
+    </g>
+  </g>
+</svg>
