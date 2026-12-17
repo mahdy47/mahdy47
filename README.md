@@ -66,9 +66,10 @@
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://abdelrahman-elmahdydev.vercel.app/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/abdelrahman-el-mahdy-2367aa330/">LinkedIn</a> ·
-  <a href="https://medium.com/@abdelrahman.mahmoud0470"><img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&amp;logo=medium&amp;logoColor=white" alt="Medium" valign="middle"></a>
+  <a href="https://abdelrahman-elmahdydev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/abdelrahman-el-mahdy-2367aa330/"><img src="https://img.shields.io/badge/in%20%7C%20LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"></a>
+  <a href="https://medium.com/@abdelrahman.mahmoud0470"><img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&amp;logo=medium&amp;logoColor=white" alt="Medium"></a>
+  <a href="https://wa.me/201026411847"><img src="https://img.shields.io/badge/WhatsApp-12805C?style=flat-square&amp;logo=whatsapp&amp;logoColor=white" alt="WhatsApp"></a>
 </p>
 
 <p align="center">
