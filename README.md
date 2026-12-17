@@ -1,6 +1,49 @@
+<h1 align="center">Hi, I'm Mahdi 👋</h1>
+
 <p align="center">
-  <img src="assets/profile-motion.svg" alt="Mahdi — Web, Mobile Application and Network Security" width="1000">
+  <img src="assets/profile-motion.svg" alt="Mahdi · Web, Mobile Application and Network Security" width="1000">
 </p>
+
+<p align="center">
+  I'm a Computer Science student at El Shorouk Academy interested in web, mobile application, and network security.<br>
+  I build web applications and Python tools, and practice through CTFs and hands-on labs.
+</p>
+
+---
+
+## 🔥 Streak Stats & Languages
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mahdy47&amp;theme=algolia" alt="Mahdi's GitHub contribution streak">
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mahdy47&amp;theme=tokyonight" alt="Mahdi's public repositories by language">
+</p>
+
+---
+
+## 🏆 Projects & Achievements
+
+| Project | What it does |
+| --- | --- |
+| [CyberStudyHub](https://github.com/mahdy47/cyberstudyhub) | A cybersecurity study workspace with encrypted notes, two-factor authentication, CTF tracking, and a Pomodoro timer. |
+| [scopeout](https://github.com/mahdy47/scopeout) | A read-only dashboard for tracking assessment assets, services, and coverage. |
+| [Port Scanner](https://github.com/mahdy47/Port-Scanner-) | A Python utility for authorized network assessments with exportable results. |
+| [Football Booking Website](https://github.com/mahdy47/Football-booking-website) | A browser app for creating and joining matches. |
+
+[View GitHub Achievements](https://github.com/mahdy47?tab=achievements)
+
+---
+
+## ⚡ Profile Summary
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mahdy47&amp;theme=tokyonight" alt="Summary of Mahdi's GitHub activity" width="650">
+</p>
+
+---
+
+## 🤝 Let's Connect
 
 <p align="center">
   <a href="https://abdelrahman-elmahdydev.vercel.app/">Portfolio</a> ·
@@ -8,20 +51,8 @@
   <a href="https://medium.com/@abdelrahman.mahmoud0470">Medium</a>
 </p>
 
-I'm a Computer Science student at El Shorouk Academy with a focus on web security, mobile application security, and network security. I build web applications and Python tools for security workflows, and practice through CTFs and hands-on labs.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mahdy47&amp;style=flat-square&amp;color=0e7490" alt="Profile view counter">
+</p>
 
-## Featured project
-
-### [CyberStudyHub](https://github.com/mahdy47/cyberstudyhub)
-
-A study workspace for cybersecurity students with encrypted notes, two-factor authentication, CTF tracking, and a Pomodoro timer.
-
-`React` · `TypeScript` · `Express` · `Prisma`
-
-## More projects
-
-| Project | What it does |
-| --- | --- |
-| [scopeout](https://github.com/mahdy47/scopeout) | Tracks assessment assets, services, and coverage in a read-only dashboard. Built with Python and SQLite. |
-| [Port Scanner](https://github.com/mahdy47/Port-Scanner-) | A Python utility for authorized network assessments with exportable results. |
-| [Football Booking Website](https://github.com/mahdy47/Football-booking-website) | A browser app for creating and joining matches, with local storage for match data. |
+<sub>Layout adapted from <a href="https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/blob/master/Temitope.md">Temitope's profile template</a>.</sub>
