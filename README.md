@@ -1,17 +1,27 @@
-# Abdelrahman Mahmoud
+<p align="center">
+  <img src="assets/profile-banner.gif" alt="Mahdi — Cybersecurity student focused on web and network security" width="1000">
+</p>
 
-I'm a Computer Science student at El Shorouk Academy, focused on web and network security. I build web apps and Python tools and practice through CTFs and security labs.
+<p align="center">
+  <a href="https://abdelrahman-elmahdydev.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/abdelrahman-el-mahdy-2367aa330/">LinkedIn</a> ·
+  <a href="https://medium.com/@abdelrahman.mahmoud0470">Medium</a>
+</p>
 
-[Portfolio](https://abdelrahman-elmahdydev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abdelrahman-el-mahdy-2367aa330/) · [Medium](https://medium.com/@abdelrahman.mahmoud0470)
+I'm a Computer Science student at El Shorouk Academy. I build web applications and Python tools for security workflows, and practice through CTFs and hands-on labs.
 
-## Selected projects
+## Featured project
 
-| Project | What I built |
+### [CyberStudyHub](https://github.com/mahdy47/cyberstudyhub)
+
+A study workspace for cybersecurity students with encrypted notes, two-factor authentication, CTF tracking, and a Pomodoro timer.
+
+`React` · `TypeScript` · `Express` · `Prisma`
+
+## More projects
+
+| Project | What it does |
 | --- | --- |
-| [CyberStudyHub](https://github.com/mahdy47/cyberstudyhub) | A study workspace for cybersecurity students with encrypted notes, two-factor authentication, CTF tracking, and a Pomodoro timer. Built with React, TypeScript, Express, and Prisma. |
-| [scopeout](https://github.com/mahdy47/scopeout) | A Python and SQLite tool for keeping track of assets, services, and assessment coverage, with a read-only web dashboard. |
+| [scopeout](https://github.com/mahdy47/scopeout) | Tracks assessment assets, services, and coverage in a read-only dashboard. Built with Python and SQLite. |
 | [Port Scanner](https://github.com/mahdy47/Port-Scanner-) | A Python utility for authorized network assessments with exportable results. |
-| [Football Booking Website](https://github.com/mahdy47/Football-booking-website) | A browser-based app for creating and joining football matches, with local storage for match data. |
-
-**Current focus** · Web application security, network security, and building software with clear, testable behavior.
-
+| [Football Booking Website](https://github.com/mahdy47/Football-booking-website) | A browser app for creating and joining matches, with local storage for match data. |
