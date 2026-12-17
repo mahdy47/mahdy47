@@ -22,7 +22,17 @@
 
 ---
 
-## 🏆 Projects & Achievements
+## 🏆 Trophies
+
+<p align="center">
+  <a href="https://github.com/mahdy47?tab=achievements">
+    <img src="https://gitshine.com/trophy?username=mahdy47&amp;row=1&amp;column=3&amp;theme=algolia" alt="Mahdi's GitHub trophies for experience, commits, and repositories">
+  </a>
+</p>
+
+---
+
+## Projects
 
 | Project | What it does |
 | --- | --- |
@@ -30,8 +40,6 @@
 | [scopeout](https://github.com/mahdy47/scopeout) | A read-only dashboard for tracking assessment assets, services, and coverage. |
 | [Port Scanner](https://github.com/mahdy47/Port-Scanner-) | A Python utility for authorized network assessments with exportable results. |
 | [Football Booking Website](https://github.com/mahdy47/Football-booking-website) | A browser app for creating and joining matches. |
-
-[View GitHub Achievements](https://github.com/mahdy47?tab=achievements)
 
 ---
 
