@@ -25,6 +25,31 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Refresh the Mahdi profile summary
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          from urllib.request import urlopen
+          from xml.etree import ElementTree
+
+          url = "https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mahdy47&theme=tokyonight"
+          with urlopen(url, timeout=20) as response:
+              card = response.read().decode("utf-8")
+          if ElementTree.fromstring(card).tag != "{http://www.w3.org/2000/svg}svg":
+              raise ValueError("Profile summary response is not an SVG")
+          card, count = re.subn(
+              r"(<text\b[^>]*>)mahdy47(?: \([^<]*\))?(</text>)",
+              r"\g<1>Mahdi\g<2>",
+              card,
+              count=1,
+              flags=re.IGNORECASE,
+          )
+          if count != 1:
+              raise ValueError("Could not find profile title")
+          Path("dist/profile-summary.svg").write_text(card, encoding="utf-8")
+          PY
+
       - name: Publish animation
         uses: crazy-max/ghaction-github-pages@v4
         with:
