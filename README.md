@@ -46,7 +46,7 @@
 ## ⚡ Profile Summary
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mahdy47&amp;theme=tokyonight" alt="Summary of Mahdi's GitHub activity" width="650">
+  <img src="https://raw.githubusercontent.com/mahdy47/mahdy47/output/profile-summary.svg" alt="Summary of Mahdi's GitHub activity" width="650">
 </p>
 
 ---
